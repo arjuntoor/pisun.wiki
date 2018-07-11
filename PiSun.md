@@ -1,4 +1,4 @@
-# PiSun
+# Introduction
 
 PiSun is a light-hearted 'thought experiment' or 'thought project' which aims to describe in detail how one could send a DIY IoT device to the Sun.
 
