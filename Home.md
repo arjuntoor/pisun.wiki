@@ -8,5 +8,5 @@ This _thought project_ aims to discuss, in detail, sending a simple DIY IoT devi
 
 The key areas can be broken down into:
 * The [device](device)
-* The launch
-* The epic journey
+* The [launch](launch)
+* The epic [journey](journey)
